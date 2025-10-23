@@ -1,0 +1,58 @@
+{
+  "Home": {
+    "title": "Home",
+    "description": "Welcome to the home page"
+  },
+  "Metadata": {
+    "default_title": "Thai Dymong Portfolio",
+    "default_description": "Full-stack developer specializing in React, Next.js, and modern web technologies"
+  },
+  "AboutMe": {
+    "section_label": "THE DEVELOPER BEHIND THE CODE",
+    "name": "I'm Thai Dymong!",
+    "title": "Software Developer",
+    "description": "Innovative web developer with 2+ years of real-world experience turning complex ideas into elegant, user-friendly digital solutions. I thrive on building responsive web applications, optimizing API performance, and solving challenging technical puzzles. I hold a Bachelor of Science in Software Development and work extensively with JavaScript, TypeScript, and modern frameworks like React.js, Next.js, Vue.js, Node.js, and Nest.js.",
+    "technologies": {
+      "intro": "Proficient in",
+      "list": ["React JS", "Next JS", "TypeScript", "Tailwind CSS", "Shadcn", "Vue JS", "Node JS", "Nest JS"],
+      "additional": "And",
+      "extra_tech": "GraphQL"
+    },
+    "cta": {
+      "contact_button": "Get In Touch",
+      "resume_button": "Download Resume",
+      "projects_button": "View Projects"
+    }
+  },
+  "Experience": {
+    "title": "EXPERIENCE",
+    "current": "Current",
+    "period": "June 2023 - Present",
+    "company": "Department of Planning Statistics and Trade Information, Ministry of Commerce",
+    "location": "Phnom Penh",
+    "position": "Web Developer",
+    "responsibility1": "Developed and maintained UI features from Figma designs",
+    "responsibility2": "Designed reusable components, API Integration",
+    "responsibility3": "Converted multimedia content for web applications",
+    "responsibility4": "Developed dashboard reports and converted data into doc and Excel formats",
+    "responsibility5": "Seamlessly integrated the backend with the frontend, ensuring smooth data communication, optimizing API calls, and maintaining consistent performance across complex UI components.",
+    "responsibility6": "Designed and implemented RESTful and GraphQL API endpoints for core business logic",
+    "responsibility7": "Optimized database queries, implemented authentication middleware"
+  },
+  "TechStack": {
+    "title": "TECH STACK",
+    "technologies": "Technologies & Tools",
+    "additional": "Always exploring and learning new technologies to stay current with industry trends.",
+    "description": "As an individual passionate about continuous learning, I strive to keep pace with the latest technological developments. The following represents my prior technical experience."
+  },
+  "Footer": {
+    "home": "Home",
+    "copyright_name": "ThaiDymong"
+  },
+  "Error": {
+    "500_title": "500 Page",
+    "reset_button": "Reset",
+    "404_title": "404 Page",
+    "404_message": "The page you are looking for is not here."
+  }
+}

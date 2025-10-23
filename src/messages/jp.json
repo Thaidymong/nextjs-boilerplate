@@ -1,0 +1,58 @@
+{
+  "Home": {
+    "title": "ホーム",
+    "description": "ホームページへようこそ"
+  },
+  "Metadata": {
+    "default_title": "Thai Dymong ポートフォリオ",
+    "default_description": "React、Next.js、モダンなウェブ技術を専門とするフルスタック開発者"
+  },
+  "AboutMe": {
+    "section_label": "コードの向こう側にいる開発者",
+    "name": "Thai Dymong です！",
+    "title": "ソフトウェア開発者",
+    "description": "革新的なWeb開発者として、複雑なアイデアをエレガントでユーザーフレンドリーなデジタルソリューションに変える2年以上の実務経験があります。レスポンシブなWebアプリケーションの構築、APIパフォーマンスの最適化、そして困難な技術的課題の解決に情熱を注いでいます。ソフトウェア開発の理学士号を保持しており、JavaScript、TypeScript、そしてReact.js、Next.js、Vue.js、Node.js、Nest.jsといった最新のフレームワークを幅広く扱っています。",
+      "technologies": {
+      "intro": "習得技術",
+      "list": ["React JS", "Next JS", "TypeScript", "Tailwind CSS", "Shadcn", "Vue JS", "Node JS", "Nest JS"],
+      "additional": "そして",
+      "extra_tech": "GraphQL"
+    },
+    "cta": {
+      "contact_button": "お問い合わせ",
+      "resume_button": "履歴書をダウンロード",
+      "projects_button": "プロジェクトを見る"
+    }
+  },
+  "Experience": {
+    "title": "経験",
+    "current": "現在",
+    "period": "2023年6月 - 現在",
+    "company": "商務省計画統計貿易情報局",
+    "location": "プノンペン",
+    "position": "ウェブ開発者",
+    "responsibility1": "FigmaデザインからのUI機能の開発と保守",
+    "responsibility2": "再利用可能なコンポーネントの設計、API統合",
+    "responsibility3": "ウェブアプリケーション用のマルチメディアコンテンツの変換",
+    "responsibility4": "ダッシュボードレポートの開発とデータのドキュメント・Excel形式への変換",
+    "responsibility5": "バックエンドとフロントエンドのシームレスな統合により、スムーズなデータ通信を確保し、API呼び出しを最適化し、複雑なUIコンポーネント全体で一貫したパフォーマンスを維持。",
+    "responsibility6": "コアビジネスロジック用の RESTful および GraphQL API エンドポイントの設計と実装",
+    "responsibility7": "データベースクエリの最適化、認証ミドルウェアの実装"
+  },
+  "TechStack": {
+    "title": "技術スタック",
+    "technologies": "技術とツール",
+    "additional": "業界のトレンドに遅れないよう、常に新しい技術を探求し学習しています。",
+    "description": "継続的な学習に情熱を注ぐ個人として、最新の技術開発に歩調を合わせるよう努めています。以下は私の過去の技術経験を表しています。"
+  },
+  "Footer": {
+    "home": "ホーム",
+    "copyright_name": "ThaiDymong"
+  },
+  "Error": {
+    "500_title": "500 エラーページ",
+    "reset_button": "リセット",
+    "404_title": "404 エラーページ",
+    "404_message": "お探しのページは見つかりません。"
+  }
+}
